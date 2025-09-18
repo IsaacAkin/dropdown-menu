@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: inline;
+}
+
+ul {
+    list-style: none;
+}
+
+ul>li {
+    display: inline-block;
+    position: relative;
+}
+
+ul,
+li>a {
+    display: block;
+    border: 1px solid black;
+    padding: 20px 25px;
+    text-decoration: none;
+    text-align: center;
+}
+
+ul>li>ul.dropdown>li {
+    display: block;
+}
+
+.dropdown {
+    width: 100%;
+    visibility: hidden;
+    display: none;
+    border: 1px solid black;
+    position: absolute;
+    z-index: 999;
+}
+
+.visible {
+    visibility: visible;
+    display: block;
+}
